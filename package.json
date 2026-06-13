@@ -1,0 +1,25 @@
+{
+  "name": "noslop",
+  "version": "0.1.0",
+  "description": "Lint bug bounty reports and writeups for the tells that make a reader assume a language model wrote it.",
+  "type": "module",
+  "bin": {
+    "noslop": "bin/noslop.mjs"
+  },
+  "scripts": {
+    "demo": "node bin/noslop.mjs examples/bad-report.md"
+  },
+  "files": [
+    "bin"
+  ],
+  "keywords": [
+    "bug-bounty",
+    "writing",
+    "linter",
+    "ai-detection",
+    "report",
+    "triage"
+  ],
+  "author": "Vladyslav Dmitriiev (dubcrab)",
+  "license": "MIT"
+}
